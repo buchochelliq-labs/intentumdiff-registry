@@ -82,7 +82,7 @@ Clojure parser plugin for IntentumDiff (interpret-cst mode)
 
 CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)
 
-- **Source**: git `a363d906dbb7887769d2154711ad40c25ee2063f`
+- **Source**: git `fa17c2a80954070868b834cdedf9ef81b83ee901`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-cmake-parser`
@@ -568,7 +568,7 @@ TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mod
 
 T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `452df1406a8a9c36655fd005d59c387dc67d40e8`
+- **Source**: git `c2ef6e74afe87698263235852006e63a0504e4bb`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-tsql-parser`
@@ -613,7 +613,7 @@ XML parser plugin for IntentumDiff (full-parse mode)
 
 YAML parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `1b4dd84a7ad4f04c98d4a409b4b21dcac7cf230f`
+- **Source**: git `5f6ec65ecd2c13b634868e39f6085c8959426d73`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-yaml-parser`

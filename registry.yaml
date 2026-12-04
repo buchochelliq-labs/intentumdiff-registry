@@ -78,10 +78,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-cmake-parser:
     source: git
-    ref: a363d906dbb7887769d2154711ad40c25ee2063f
+    ref: fa17c2a80954070868b834cdedf9ef81b83ee901
     description: "CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)"
     wasm_checksums:
-      cmake_parser.wasm: 857aa1b7f4eb0bd02d5820e0c8ec1e8946e115902f3040482d49d9bcbc4a12c8
+      cmake_parser.wasm: 26e3ae46041d5a610829f9d3445693067470a1d6629d36e3fee61c906f012004
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -564,10 +564,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-tsql-parser:
     source: git
-    ref: 452df1406a8a9c36655fd005d59c387dc67d40e8
+    ref: c2ef6e74afe87698263235852006e63a0504e4bb
     description: "T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      tsql_parser.wasm: 9ef98d5b2e7610b89292c45a504f095ac4735847fd9007297da0415074140925
+      tsql_parser.wasm: 633411b7b90767dba73ce83c10506ea2fbbc93ec1b1c8f125f63e379eb3480de
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -609,10 +609,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-yaml-parser:
     source: git
-    ref: 1b4dd84a7ad4f04c98d4a409b4b21dcac7cf230f
+    ref: 5f6ec65ecd2c13b634868e39f6085c8959426d73
     description: "YAML parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      yaml_parser.wasm: 80db20a4ba1acc1a0802a3f553b6a4e97e573c19c7d239ff97bd9850383c2d73
+      yaml_parser.wasm: 78c113c12f48461b6ccbe8130a67095bcdc6ea399227fe03a0ada0825b9b3c0e
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
