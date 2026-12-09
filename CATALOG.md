@@ -10,7 +10,7 @@ _69 plugins — generated from the registry manifest._
 
 ABAP (SAP) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `c4c080882a82c8f9a63016a04ad1b88b625adca5`
+- **Source**: git `a9e5258d35100f9ad03a8ba98d065a843ff29583`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-abap-parser`
@@ -19,7 +19,7 @@ ABAP (SAP) parser plugin for IntentumDiff (full-parse mode)
 
 Azure Data Factory pipeline parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `cf3f269e13dd641df87770d83b5866f2be8864e8`
+- **Source**: git `92282e438f771cb9797b76f3d74dda019a59645c`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-adf-parser`
@@ -28,7 +28,7 @@ Azure Data Factory pipeline parser plugin for IntentumDiff (full-parse mode)
 
 Lightweight AsciiDoc full-parse parser plugin for IntentumDiff
 
-- **Source**: git `1a25770ad9176fa446631ce68dc3c4a4dbae2763`
+- **Source**: git `1c3ada59be693a75f9bedf1eec8dc8c75f08d173`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-asciidoc-parser`
@@ -37,7 +37,7 @@ Lightweight AsciiDoc full-parse parser plugin for IntentumDiff
 
 Assembly parser plugin for IntentumDiff (interpret-cst mode)
 
-- **Source**: git `435ef64ddca545403dde31bde23b6c670ed6e950`
+- **Source**: git `d5acfd045d290ba7f3c47239981b5a808c23f1f5`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-asm-parser`
@@ -46,7 +46,7 @@ Assembly parser plugin for IntentumDiff (interpret-cst mode)
 
 AssemblyScript parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `1f3e4437361c4c382c2c8953cd1419e4c90e32e6`
+- **Source**: git `78182e78bf308cf34021e63e5821e0f117e7aeba`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-assemblyscript-parser`
@@ -55,7 +55,7 @@ AssemblyScript parser plugin for IntentumDiff (full-parse mode)
 
 Astro component parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `92dd44c36ecd994a78b624098a03172dbccffa4c`
+- **Source**: git `84b6c526424fbca73f2c82631674c8fec73322b7`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-astro-parser`
@@ -64,7 +64,7 @@ Astro component parser plugin for IntentumDiff (full-parse mode)
 
 Bash/Shell parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `0e18bf3ab4c8d4695902caaa4bfc1e37d9d0d999`
+- **Source**: git `70466864eff673c1beef057155ed0585a0d79d60`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-bash-parser`
@@ -82,7 +82,7 @@ Clojure parser plugin for IntentumDiff (interpret-cst mode)
 
 CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)
 
-- **Source**: git `fa17c2a80954070868b834cdedf9ef81b83ee901`
+- **Source**: git `9e1e084e7aca0476de99bbcac2aa309b5685d019`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-cmake-parser`
@@ -91,7 +91,7 @@ CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode
 
 C/C++ parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `e0dcb684aa74f8faba2adf7419af7d181597037d`
+- **Source**: git `e11d8e25e6abf9d85c2e3432e2f3cc5f2761548a`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-cpp-parser`
@@ -100,7 +100,7 @@ C/C++ parser plugin for IntentumDiff (full-parse mode)
 
 C# parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `89cbfa9cb213b671b11eb2496493cbd740634fec`
+- **Source**: git `69486fac2968b39f79883932520b2a4fd4517095`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-csharp-parser`
@@ -127,7 +127,7 @@ Dart parser plugin for IntentumDiff (interpret-cst mode)
 
 Databricks Workflows parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `86ed0e555410a3b385f51ac7bfa874bb89400292`
+- **Source**: git `aa8f0ea3a98b23d077c3e7389c32d2a310557a89`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-databricks-parser`
@@ -136,7 +136,7 @@ Databricks Workflows parser plugin for IntentumDiff (full-parse mode)
 
 DAX / Power Query M parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `94b75fcba63146a0d0875613ced82809a9abe58e`
+- **Source**: git `a7f7d7f9fd7069847f52df321df76c7b68b23ea5`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-dax-parser`
@@ -154,7 +154,7 @@ Delphi/Object Pascal parser plugin for IntentumDiff (interpret-cst mode)
 
 Dockerfile parser plugin for IntentumDiff (interpret-cst mode)
 
-- **Source**: git `aedc3d1ad0cd97b1fd0cdb20391b78dd8d7f5b54`
+- **Source**: git `d23d2870cc4f902e7cace057c5b2b82b25c13697`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-dockerfile-parser`
@@ -172,7 +172,7 @@ Elixir parser plugin for IntentumDiff (full-parse mode)
 
 FreeBASIC parser plugin for IntentumDiff (full-parse lightweight mode)
 
-- **Source**: git `eb39ce0694994f3dfe6f125f898d23c1dee32d56`
+- **Source**: git `f71ff6a1e921e9cbace68b47c39d623b380a10ca`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-freebasic-parser`
@@ -181,7 +181,7 @@ FreeBASIC parser plugin for IntentumDiff (full-parse lightweight mode)
 
 Generic (token-level) fallback parser plugin for IntentumDiff
 
-- **Source**: git `bd6163be4fc6f99d8bef0367bf55be161838bf95`
+- **Source**: git `f99af18f0187c19aea118904397326f142e149de`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-generic-parser`
@@ -190,7 +190,7 @@ Generic (token-level) fallback parser plugin for IntentumDiff
 
 Dedicated .gitignore / ignore-family full-parse parser plugin for IntentumDiff
 
-- **Source**: git `0e5ee499b977948c3b6a0064d16fd1ad686e206a`
+- **Source**: git `50542a870bf8140bb58b931fcd3a9f40740018df`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-gitignore-parser`
@@ -208,7 +208,7 @@ Go parser plugin for IntentumDiff (full-parse mode)
 
 go.mod parser plugin for IntentumDiff (tree-sitter-gomod grammar, full-parse mode)
 
-- **Source**: git `35034a79cc9cc41bd19b2cdbf2ba07a46ce46ed6`
+- **Source**: git `f6d18b02b10b8935a1a67fd6991392cd097956ac`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-gomod-parser`
@@ -217,7 +217,7 @@ go.mod parser plugin for IntentumDiff (tree-sitter-gomod grammar, full-parse mod
 
 Lightweight GraphQL full-parse parser plugin for IntentumDiff
 
-- **Source**: git `e55fbeceb6f7c36b6b3f665b0bc7eb3e10ebb351`
+- **Source**: git `15e753f59844f1991d5491da7fa67c2153132d3e`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-graphql-parser`
@@ -226,7 +226,7 @@ Lightweight GraphQL full-parse parser plugin for IntentumDiff
 
 Groovy parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `12756c11bfb6b8dc93ef338438a7ea6eccf37598`
+- **Source**: git `304b091b286ddf6958b37a5827a44c64e5fc27b7`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-groovy-parser`
@@ -244,7 +244,7 @@ Haskell parser plugin for IntentumDiff (full-parse mode)
 
 HTML parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `1f2ca38666d9a2ef02988fa282553949c8bfd0e2`
+- **Source**: git `0706bdfd9b12c58e1e039b6957666133861fd389`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-html-parser`
@@ -271,7 +271,7 @@ Java parser plugin for IntentumDiff (full-parse mode)
 
 JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `c3994ce01eb62bdbc7eb7cf99fdafe8ae2126559`
+- **Source**: git `677dedcd28f8594d0529784184a61286ca171730`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-js-ts-parser`
@@ -280,7 +280,7 @@ JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)
 
 JSON parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `1b97bf05a6468edefe5cfdde4b8cba90fa2c9377`
+- **Source**: git `c7b2ddb2aa8fdd850c5e7a2e13570d454d716941`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-json-parser`
@@ -289,7 +289,7 @@ JSON parser plugin for IntentumDiff (full-parse mode)
 
 Kotlin parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `a5f940a611500cc73c0c4fab0e244fb10111be98`
+- **Source**: git `962041653b9698b4db965ac2414faa373c11c6f8`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-kotlin-parser`
@@ -298,7 +298,7 @@ Kotlin parser plugin for IntentumDiff (full-parse mode)
 
 Lightweight LaTeX full-parse parser plugin for IntentumDiff
 
-- **Source**: git `650e421786a31eb8c519d1257a6a8b43522d0062`
+- **Source**: git `f56e7edda39e9c6b5a1d3892b37dd5f61816ca2c`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-latex-parser`
@@ -316,7 +316,7 @@ Lua parser plugin for IntentumDiff (full-parse mode)
 
 Makefile parser plugin for IntentumDiff (tree-sitter-make grammar, full-parse mode)
 
-- **Source**: git `d0ecf643ac9d6ccb395ee8949a5f72e57e08c46c`
+- **Source**: git `90287ee07d006376fa54141b38b0bc6b6130ae11`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-make-parser`
@@ -325,7 +325,7 @@ Makefile parser plugin for IntentumDiff (tree-sitter-make grammar, full-parse mo
 
 Markdown parser plugin for IntentumDiff (tree-sitter-md block grammar, full-parse mode)
 
-- **Source**: git `886b1a53c9997ac934e6759ad12bfdd0daf66e95`
+- **Source**: git `e6e86c238f6ed1f4cc444336efbe91c4b0d6b1ad`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-markdown-parser`
@@ -334,7 +334,7 @@ Markdown parser plugin for IntentumDiff (tree-sitter-md block grammar, full-pars
 
 MDX (Markdown + JSX) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `7c060e6b0be27decbf1d399287061dcc3d8c585c`
+- **Source**: git `9fbc9cb6a908d4b04e542007fe5e528e70e7bf00`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-mdx-parser`
@@ -343,7 +343,7 @@ MDX (Markdown + JSX) parser plugin for IntentumDiff (full-parse mode)
 
 Lightweight OCaml full-parse parser plugin for IntentumDiff
 
-- **Source**: git `eb5ed3b309af12ed1f0481898a0194b77a6c3880`
+- **Source**: git `101229ed163386b01d855fa9a57d245a862c7bae`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-ocaml-parser`
@@ -352,7 +352,7 @@ Lightweight OCaml full-parse parser plugin for IntentumDiff
 
 Odin parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `35aa10e1288da64f27baa0b29b6e130e727c777a`
+- **Source**: git `dc4711383dd12051f29dc5ea6c2c33fc750af4ef`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-odin-parser`
@@ -361,7 +361,7 @@ Odin parser plugin for IntentumDiff (full-parse mode)
 
 Perl parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `add4bd4d632b5b9ed09b9f3c29c42dfed4bdf5a6`
+- **Source**: git `baf8af227efd2b45cd071ff172eecada4edf303b`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-perl-parser`
@@ -370,7 +370,7 @@ Perl parser plugin for IntentumDiff (full-parse mode)
 
 PHP parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `85d81e0ba14a2c8e70738f5ea4443e56256d240f`
+- **Source**: git `ff0dfbadd96211f964fbaf22ee328d9ee9f2a0d9`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-php-parser`
@@ -379,7 +379,7 @@ PHP parser plugin for IntentumDiff (full-parse mode)
 
 PL/SQL (Oracle) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `5895fe82e59b94494c4cf5c0a12aa8b8aa56dd80`
+- **Source**: git `fd516d90b39200be9c248a020265bdd0ab12c796`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-plsql-parser`
@@ -388,7 +388,7 @@ PL/SQL (Oracle) parser plugin for IntentumDiff (full-parse mode)
 
 Lightweight PO/gettext full-parse parser plugin for IntentumDiff
 
-- **Source**: git `e1387c13dd42125104492fb9121740fcd60967d6`
+- **Source**: git `3211a18e888090589b5f1748c9e57f554796160a`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-po-parser`
@@ -397,7 +397,7 @@ Lightweight PO/gettext full-parse parser plugin for IntentumDiff
 
 PostScript parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `c4318554d0450a19b97a6ddae6a0596ed965df0c`
+- **Source**: git `388158e471248d6e78327334f832bc6c29475f31`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-postscript-parser`
@@ -406,7 +406,7 @@ PostScript parser plugin for IntentumDiff (full-parse mode)
 
 PowerShell parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `471e723524cebd247afad9d2d309a928ba34e98e`
+- **Source**: git `f6cecb44cfb379d816b964a4949a17166417b6bc`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-powershell-parser`
@@ -415,7 +415,7 @@ PowerShell parser plugin for IntentumDiff (full-parse mode)
 
 Protocol Buffers parser plugin for IntentumDiff (tree-sitter-proto grammar, full-parse mode)
 
-- **Source**: git `95485ecfd75476276f1b01ce084e775d16669e1f`
+- **Source**: git `b0fc90fe9e54a3a31bcd228d704e63062b6044c1`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-proto-parser`
@@ -424,7 +424,7 @@ Protocol Buffers parser plugin for IntentumDiff (tree-sitter-proto grammar, full
 
 Puppet parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `468a7c636a8f709e5d612949af4e81479e6bd97a`
+- **Source**: git `a9d324491a86175082d798f615aa7bc158dfec69`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-puppet-parser`
@@ -433,7 +433,7 @@ Puppet parser plugin for IntentumDiff (full-parse mode)
 
 Python parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `baba9a61b6918303954d9b305187e5249e7c4271`
+- **Source**: git `db5a17159ed2cfc1dab43ed1c6f376389aecae37`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-python-parser`
@@ -442,7 +442,7 @@ Python parser plugin for IntentumDiff (full-parse mode)
 
 Q# (Microsoft Quantum) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `3002f4cdfa811c80e2db02c5756c61639e6b22dc`
+- **Source**: git `f4094c28c7195932d0ad3b4c1ff0788c49c73ba6`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-qsharp-parser`
@@ -460,7 +460,7 @@ R parser plugin for IntentumDiff (interpret-cst mode)
 
 Lightweight ReasonML full-parse parser plugin for IntentumDiff
 
-- **Source**: git `0c7a98b4e0fc78fbf0c42d6eed4f4f6a4d63d7ad`
+- **Source**: git `f45ea94c2fd142878e94ca0bb43544505afca1a5`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-reasonml-parser`
@@ -478,7 +478,7 @@ Ruby parser plugin for IntentumDiff (full-parse mode)
 
 Rust parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `973ce6ecf0ceed75f083825e69672a3d2a5ede6a`
+- **Source**: git `28c5ae39d351fe89f09482b94f920050dbaadab6`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-rust-parser`
@@ -487,7 +487,7 @@ Rust parser plugin for IntentumDiff (full-parse mode)
 
 SAS parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `4221c0a3361b6fba6d4baf40b998b30f479ae10e`
+- **Source**: git `4bbec17317f7b76bdd19694138fa2fc40d70945a`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-sas-parser`
@@ -505,7 +505,7 @@ Scala parser plugin for IntentumDiff (full-parse mode)
 
 SCSS parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `fe53fe8195c939ef6865531dbd0fbc9b24cdae54`
+- **Source**: git `53304376b29de35c26c6fe01428e00cd612460ca`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-scss-parser`
@@ -514,7 +514,7 @@ SCSS parser plugin for IntentumDiff (full-parse mode)
 
 SQL parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `7f9223059b421a73781395e31abcf4ed82b1aab6`
+- **Source**: git `fa10bb693b779e5c0fde906b6beaef4ffc048b60`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-sql-parser`
@@ -532,7 +532,7 @@ Squirrel parser plugin for IntentumDiff (interpret-cst mode)
 
 Svelte component parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `15be2374809a13396d2e90e7b03a4c3e73faf3d2`
+- **Source**: git `b1086a6ccc6a3e838de23b1b6980cda69e0514f7`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-svelte-parser`
@@ -541,7 +541,7 @@ Svelte component parser plugin for IntentumDiff (full-parse mode)
 
 Swift parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `d5a3fadeb5fae7db1d9dc748f3391616824c66c9`
+- **Source**: git `24cbaddb3c300f86bf02cb57688ef366fa92132d`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-swift-parser`
@@ -550,7 +550,7 @@ Swift parser plugin for IntentumDiff (full-parse mode)
 
 Terraform/HCL parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `4c53dfd04d06bcb7d9f7c6461092e55565b43590`
+- **Source**: git `58d7b2c4b73354cfdf7481eaef7ddf01a68881a1`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-terraform-parser`
@@ -559,7 +559,7 @@ Terraform/HCL parser plugin for IntentumDiff (full-parse mode)
 
 TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mode)
 
-- **Source**: git `847d75ebba563635a534752d2bf3dffff802842a`
+- **Source**: git `e11c51c7f83592a78a454f6de387c5bb2550a72b`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-toml-parser`
@@ -568,7 +568,7 @@ TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mod
 
 T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `c2ef6e74afe87698263235852006e63a0504e4bb`
+- **Source**: git `51c704bf08b03def8e386533064237351d6429f8`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-tsql-parser`
@@ -577,7 +577,7 @@ T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
 
 Visual Basic .NET parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `c096b6185d586939b4e2da8c3ab0a60f0a6bb734`
+- **Source**: git `49fadfcfbba9582db7e2636077e0b84e0940d4b7`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-vbnet-parser`
@@ -586,7 +586,7 @@ Visual Basic .NET parser plugin for IntentumDiff (full-parse mode)
 
 Vue SFC parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `ffa21628457ae21d38b0d4c81e5512a7a31559c0`
+- **Source**: git `b8f84aacb7e1597e9d827f22b6880ca261611fe1`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-vue-parser`
@@ -595,7 +595,7 @@ Vue SFC parser plugin for IntentumDiff (full-parse mode)
 
 WebAssembly Text (WAT) parser plugin for IntentumDiff (interpret-cst mode)
 
-- **Source**: git `44e87dd5ee1eaf7ff2ece77609fbea00496ac9fa`
+- **Source**: git `89202ee445a388f997126797c393ac3a31e80699`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-wat-parser`
@@ -613,7 +613,7 @@ XML parser plugin for IntentumDiff (full-parse mode)
 
 YAML parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `5f6ec65ecd2c13b634868e39f6085c8959426d73`
+- **Source**: git `6893de312d4a9f11adf111958becaa35c613bd64`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-yaml-parser`
