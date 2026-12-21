@@ -226,7 +226,7 @@ Lightweight GraphQL full-parse parser plugin for IntentumDiff
 
 Groovy parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `304b091b286ddf6958b37a5827a44c64e5fc27b7`
+- **Source**: git `b03c54188ed39097e3df7aca29077799b6f5af6b`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-groovy-parser`
@@ -361,7 +361,7 @@ Lightweight OCaml full-parse parser plugin for IntentumDiff
 
 Odin parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `dc4711383dd12051f29dc5ea6c2c33fc750af4ef`
+- **Source**: git `9078c6bd287925b81bc9d5e0c62e3701993fd84c`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-odin-parser`
@@ -577,7 +577,7 @@ TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mod
 
 T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `51c704bf08b03def8e386533064237351d6429f8`
+- **Source**: git `63a9efecc5428d381ff2bac943e0b2415eefeffc`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-tsql-parser`
