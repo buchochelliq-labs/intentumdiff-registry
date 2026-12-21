@@ -114,10 +114,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-dart-parser:
     source: git
-    ref: 97f90d350c9fe35ef04d1c98e503c197ae9c2d8d
+    ref: 6e6e293f66542f62f9ce2345775e9c513d8946da
     description: "Dart parser plugin for IntentumDiff (interpret-cst mode)"
     wasm_checksums:
-      dart_parser.wasm: fba6030ba22eed10dbe3a524a7b77965ed71698ba50ce80cffd7b676b9d7e00d
+      dart_parser.wasm: 9a9189fca12b2347ec6c0926851946b1028c470b9623d66bef4eb72b724ab065
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"

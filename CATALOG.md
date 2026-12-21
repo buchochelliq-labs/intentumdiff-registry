@@ -118,7 +118,7 @@ CSS parser plugin for IntentumDiff (full-parse mode)
 
 Dart parser plugin for IntentumDiff (interpret-cst mode)
 
-- **Source**: git `97f90d350c9fe35ef04d1c98e503c197ae9c2d8d`
+- **Source**: git `6e6e293f66542f62f9ce2345775e9c513d8946da`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-dart-parser`
