@@ -226,7 +226,7 @@ Lightweight GraphQL full-parse parser plugin for IntentumDiff
 
 Groovy parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `304b091b286ddf6958b37a5827a44c64e5fc27b7`
+- **Source**: git `b03c54188ed39097e3df7aca29077799b6f5af6b`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-groovy-parser`
