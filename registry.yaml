@@ -357,10 +357,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-odin-parser:
     source: git
-    ref: dc4711383dd12051f29dc5ea6c2c33fc750af4ef
+    ref: 9078c6bd287925b81bc9d5e0c62e3701993fd84c
     description: "Odin parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      odin_parser.wasm: 2205a1ca00ce778da8ac098484143fc636655cd7068a46677ac6ba7c89101e3c
+      odin_parser.wasm: 7c28ad5faa074a362da17fee4a42b6386d71cbbb25f3ebc42c69754d61be7d6f
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -573,10 +573,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-tsql-parser:
     source: git
-    ref: 51c704bf08b03def8e386533064237351d6429f8
+    ref: 63a9efecc5428d381ff2bac943e0b2415eefeffc
     description: "T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      tsql_parser.wasm: 88428ca5f474fa498c4996e5b760989bb3e5bf039ee69fccb42379c686ff1d42
+      tsql_parser.wasm: 54a98ab8dc55a031f35cec739cc0dcd5cabcd27afa50b0718cb6c22e6b4049d2
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
