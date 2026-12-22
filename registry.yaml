@@ -222,10 +222,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-groovy-parser:
     source: git
-    ref: b03c54188ed39097e3df7aca29077799b6f5af6b
+    ref: 538dcb447d4841d7a5de2e9a12683c52767c84ce
     description: "Groovy parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      groovy_parser.wasm: 39c65382a4286ea34d9419327ff24f51efa3dba0eefa5d2d12a6be2835b0bd8e
+      groovy_parser.wasm: 4309a9cfa8fb81a61fcb512503635557c4ab4c8e1d327d7016e69aa25418c586
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
