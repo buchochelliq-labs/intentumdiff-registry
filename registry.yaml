@@ -474,10 +474,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-ruby-parser:
     source: git
-    ref: f7d0de5ac65b267c111dcc2530ed251210ac740d
+    ref: c910dcdac1c6f5c9513ffdaa9da410d49cd6c97f
     description: "Ruby parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      ruby_parser.wasm: fd498148f67dc30c5f03a373ae59839d3ea9edd544efc5348232049bca100e48
+      ruby_parser.wasm: 19f040525eaf499c70001abea7a99c08083b42b472abd4d9c4f5a4d53ba01a70
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"

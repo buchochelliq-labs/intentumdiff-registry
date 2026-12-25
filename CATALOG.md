@@ -478,7 +478,7 @@ Lightweight ReasonML full-parse parser plugin for IntentumDiff
 
 Ruby parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `f7d0de5ac65b267c111dcc2530ed251210ac740d`
+- **Source**: git `c910dcdac1c6f5c9513ffdaa9da410d49cd6c97f`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-ruby-parser`
