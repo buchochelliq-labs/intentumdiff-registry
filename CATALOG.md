@@ -577,7 +577,7 @@ TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mod
 
 T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `63a9efecc5428d381ff2bac943e0b2415eefeffc`
+- **Source**: git `85b6156778b25fd7cceb02ac3288070e74b46057`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-tsql-parser`
