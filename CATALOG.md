@@ -568,7 +568,7 @@ Terraform/HCL parser plugin for IntentumDiff (full-parse mode)
 
 TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mode)
 
-- **Source**: git `e11c51c7f83592a78a454f6de387c5bb2550a72b`
+- **Source**: git `813d957aaa4451a775de5a8868bab0f1f46d1d95`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-toml-parser`
@@ -622,7 +622,7 @@ XML parser plugin for IntentumDiff (full-parse mode)
 
 YAML parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `6893de312d4a9f11adf111958becaa35c613bd64`
+- **Source**: git `117524b11aca8826a7c37c3389dc6302d79ee238`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-yaml-parser`
