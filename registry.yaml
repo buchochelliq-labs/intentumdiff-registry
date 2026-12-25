@@ -564,7 +564,7 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-toml-parser:
     source: git
-    ref: 813d957aaa4451a775de5a8868bab0f1f46d1d95
+    ref: 60cd7add3e1ea533695ae997b232db1561b258aa
     description: "TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mode)"
     wasm_checksums:
       toml_parser.wasm: 9555c8dee59d8866194f670d8daa106301243aee98fd2a2ef5e0335d4364ec56
@@ -618,7 +618,7 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-yaml-parser:
     source: git
-    ref: 117524b11aca8826a7c37c3389dc6302d79ee238
+    ref: 70d7d4e14a1886078a8613a207cbb6b9a8cce853
     description: "YAML parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
       yaml_parser.wasm: 07c13a99b874205ef8593ec54caae32e9e45052a69a67bf1235a3f7c3c6382da
