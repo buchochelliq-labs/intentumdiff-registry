@@ -576,7 +576,7 @@ plugins:
     ref: 85b6156778b25fd7cceb02ac3288070e74b46057
     description: "T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      tsql_parser.wasm: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+      tsql_parser.wasm: 495c38814be717a8446e1449851232fdc0f7f0c7044bfa08c4da3e2cf36379d7
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
