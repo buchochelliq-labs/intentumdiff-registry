@@ -573,10 +573,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-tsql-parser:
     source: git
-    ref: 63a9efecc5428d381ff2bac943e0b2415eefeffc
+    ref: 85b6156778b25fd7cceb02ac3288070e74b46057
     description: "T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      tsql_parser.wasm: 54a98ab8dc55a031f35cec739cc0dcd5cabcd27afa50b0718cb6c22e6b4049d2
+      tsql_parser.wasm: 495c38814be717a8446e1449851232fdc0f7f0c7044bfa08c4da3e2cf36379d7
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
