@@ -244,7 +244,7 @@ Haskell parser plugin for IntentumDiff (full-parse mode)
 
 HTML parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `0706bdfd9b12c58e1e039b6957666133861fd389`
+- **Source**: git `606cf8006da5dc8b81ca25c76c917720689f2e9c`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-html-parser`
@@ -271,7 +271,7 @@ Java parser plugin for IntentumDiff (full-parse mode)
 
 JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `2e528d0dc9724b7c7ae786b5fa4ab61370067491`
+- **Source**: git `f35eba78709c7f85c7340b0d5134a72e06ef5d51`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-js-ts-parser`
