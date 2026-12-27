@@ -271,7 +271,7 @@ Java parser plugin for IntentumDiff (full-parse mode)
 
 JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `f6b7096714eab439ead9f7ef99e3c9b727eec6b8`
+- **Source**: git `2e528d0dc9724b7c7ae786b5fa4ab61370067491`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-js-ts-parser`
