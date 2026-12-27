@@ -78,10 +78,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-cmake-parser:
     source: git
-    ref: 9e1e084e7aca0476de99bbcac2aa309b5685d019
+    ref: b344ddb83254f99d6cbc4569d66cc84f40f47eb2
     description: "CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)"
     wasm_checksums:
-      cmake_parser.wasm: 9af9f08daf062d8b954c54b6e4ec84d33360e1737775ae614042e4410330ae84
+      cmake_parser.wasm: 905386e89de202e5327f5ce6a1e57c5641376af39f0550c415a4b77725779974
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -267,19 +267,19 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-js-ts-parser:
     source: git
-    ref: f35eba78709c7f85c7340b0d5134a72e06ef5d51
+    ref: 22240a117cbc723afe53641a342bf714531c240b
     description: "JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      js_ts_parser.wasm: fcf40d51f34ff816ed5b85e32b415aa254ca6b6e2f326ebdde1adeadd2685ee6
+      js_ts_parser.wasm: 9869a7c07f6d81f9e87f3e4e8834cb0ad206daf208e6de56b61fbbf80e432b10
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-json-parser:
     source: git
-    ref: c7b2ddb2aa8fdd850c5e7a2e13570d454d716941
+    ref: 9252966e2b92c2a6c7d350dd0a001a7723f3f4cb
     description: "JSON parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      json_parser.wasm: b0b2f9791b612af08784be22bd6d85e132a0435de628ab6dd3a8fe8b0529550f
+      json_parser.wasm: 8cf4ef80cb9b6da36cbf397687c91cd87c9531525f1146440a62179ba90bc23a
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -573,10 +573,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-tsql-parser:
     source: git
-    ref: 85b6156778b25fd7cceb02ac3288070e74b46057
+    ref: 0ee670bb2772baab5b0c9ff98c58054d0e421569
     description: "T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      tsql_parser.wasm: 495c38814be717a8446e1449851232fdc0f7f0c7044bfa08c4da3e2cf36379d7
+      tsql_parser.wasm: 0d9729cc64e52b3d753fe3f593fcaf06ef531510aed1bfb7716756769f37ab57
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
