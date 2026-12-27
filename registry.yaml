@@ -87,10 +87,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-cpp-parser:
     source: git
-    ref: e11d8e25e6abf9d85c2e3432e2f3cc5f2761548a
+    ref: d6ffa18713b395482f591f6e66ec82b7d6450f3f
     description: "C/C++ parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      cpp_parser.wasm: 65ba744f1d7625f6962fa47754866b3235862a7399b55c34ae084d84d893fcad
+      cpp_parser.wasm: eb0e3599b7062a488cec46fc0989425bc5a4c3d2f26aba90119d42c3eb574743
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"

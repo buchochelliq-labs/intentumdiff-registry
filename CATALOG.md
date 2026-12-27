@@ -91,7 +91,7 @@ CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode
 
 C/C++ parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `e11d8e25e6abf9d85c2e3432e2f3cc5f2761548a`
+- **Source**: git `d6ffa18713b395482f591f6e66ec82b7d6450f3f`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-cpp-parser`
