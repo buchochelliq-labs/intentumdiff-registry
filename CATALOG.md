@@ -82,7 +82,7 @@ Clojure parser plugin for IntentumDiff (interpret-cst mode)
 
 CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)
 
-- **Source**: git `9e1e084e7aca0476de99bbcac2aa309b5685d019`
+- **Source**: git `b344ddb83254f99d6cbc4569d66cc84f40f47eb2`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-cmake-parser`

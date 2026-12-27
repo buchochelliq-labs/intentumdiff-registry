@@ -78,10 +78,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-cmake-parser:
     source: git
-    ref: 9e1e084e7aca0476de99bbcac2aa309b5685d019
+    ref: b344ddb83254f99d6cbc4569d66cc84f40f47eb2
     description: "CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)"
     wasm_checksums:
-      cmake_parser.wasm: 9af9f08daf062d8b954c54b6e4ec84d33360e1737775ae614042e4410330ae84
+      cmake_parser.wasm: 905386e89de202e5327f5ce6a1e57c5641376af39f0550c415a4b77725779974
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
