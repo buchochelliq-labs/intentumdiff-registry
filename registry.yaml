@@ -519,10 +519,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-sql-parser:
     source: git
-    ref: fa10bb693b779e5c0fde906b6beaef4ffc048b60
+    ref: 36db19a3746bbd9d50b23852cb32331d036df6e2
     description: "SQL parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      sql_parser.wasm: a9442ffd36eac3f20e56a03bfd52ae11027255968468ea6ff03179b7ea3e5641
+      sql_parser.wasm: cdc2beb78b03658226821eaf35ceac44b26b3c2a078a424b2048cbf233e315f7
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"

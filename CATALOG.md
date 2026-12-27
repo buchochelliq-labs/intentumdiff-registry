@@ -523,7 +523,7 @@ SCSS parser plugin for IntentumDiff (full-parse mode)
 
 SQL parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `fa10bb693b779e5c0fde906b6beaef4ffc048b60`
+- **Source**: git `36db19a3746bbd9d50b23852cb32331d036df6e2`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-sql-parser`
