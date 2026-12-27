@@ -91,7 +91,7 @@ CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode
 
 C/C++ parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `d6ffa18713b395482f591f6e66ec82b7d6450f3f`
+- **Source**: git `ba77755be3df6e61c32bd9e9507db2fc1c507d49`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-cpp-parser`
@@ -271,7 +271,7 @@ Java parser plugin for IntentumDiff (full-parse mode)
 
 JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `677dedcd28f8594d0529784184a61286ca171730`
+- **Source**: git `f6b7096714eab439ead9f7ef99e3c9b727eec6b8`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-js-ts-parser`
@@ -622,7 +622,7 @@ XML parser plugin for IntentumDiff (full-parse mode)
 
 YAML parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `70d7d4e14a1886078a8613a207cbb6b9a8cce853`
+- **Source**: git `43d19bba86f3a4f17d1e003afdcc8d89a53e51b6`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-yaml-parser`
