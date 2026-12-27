@@ -267,10 +267,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-js-ts-parser:
     source: git
-    ref: f6b7096714eab439ead9f7ef99e3c9b727eec6b8
+    ref: 2e528d0dc9724b7c7ae786b5fa4ab61370067491
     description: "JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      js_ts_parser.wasm: d6e34a6ecdf2c38698fd31f87348c9782299f034cdaf882841853b6a7ea50b22
+      js_ts_parser.wasm: 7ddb79026177970ce0d74cd56a261f9dc58bd5368eaa4372358ff4c0dbac2027
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
