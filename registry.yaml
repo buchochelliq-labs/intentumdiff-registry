@@ -240,10 +240,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-html-parser:
     source: git
-    ref: 0706bdfd9b12c58e1e039b6957666133861fd389
+    ref: 606cf8006da5dc8b81ca25c76c917720689f2e9c
     description: "HTML parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      html_parser.wasm: fe60308f62a5b62155235f787a0c07e6182edfe5f1f5a2f28e73b87a5091d759
+      html_parser.wasm: 0a3fea5635e35194c32b7a5a2a61cb0476b12ef141d24369fa4fe381a00cf9cf
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -267,10 +267,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-js-ts-parser:
     source: git
-    ref: 2e528d0dc9724b7c7ae786b5fa4ab61370067491
+    ref: f35eba78709c7f85c7340b0d5134a72e06ef5d51
     description: "JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      js_ts_parser.wasm: 7ddb79026177970ce0d74cd56a261f9dc58bd5368eaa4372358ff4c0dbac2027
+      js_ts_parser.wasm: fcf40d51f34ff816ed5b85e32b415aa254ca6b6e2f326ebdde1adeadd2685ee6
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
