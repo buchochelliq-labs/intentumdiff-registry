@@ -114,10 +114,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-dart-parser:
     source: git
-    ref: 6e6e293f66542f62f9ce2345775e9c513d8946da
+    ref: 386a9f23b15c3d4c923a3c7316f2597f473908cd
     description: "Dart parser plugin for IntentumDiff (interpret-cst mode)"
     wasm_checksums:
-      dart_parser.wasm: 9a9189fca12b2347ec6c0926851946b1028c470b9623d66bef4eb72b724ab065
+      dart_parser.wasm: 149555a069b7a5df6451925635884f1c68eb7dcf2c7fe86fd02af8b02b11b051
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -267,10 +267,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-js-ts-parser:
     source: git
-    ref: 22240a117cbc723afe53641a342bf714531c240b
+    ref: 52382b7892fd8f7a56a294e1332d45c0459681da
     description: "JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      js_ts_parser.wasm: 9869a7c07f6d81f9e87f3e4e8834cb0ad206daf208e6de56b61fbbf80e432b10
+      js_ts_parser.wasm: f4c5a8856674de404abe87415cec4c81a9f7a5a12f6b0e7c282dc46066e0e645
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -303,10 +303,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-lua-parser:
     source: git
-    ref: 7ac427dd03060f2f18393a5b6a876e11d233665a
+    ref: bde8f03c09cfc2988682bcc6a2f29a19bffa6a09
     description: "Lua parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      lua_parser.wasm: f32b62da1ce21373ee1bed2059973e47d646252f349b061befd30b83d6e87743
+      lua_parser.wasm: 279705ddd11a5a409d0ac7f481db3c41f79b41b4a1f04c21da848770aa729fcc
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -321,19 +321,19 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-markdown-parser:
     source: git
-    ref: e6e86c238f6ed1f4cc444336efbe91c4b0d6b1ad
+    ref: a1afda16bcf3b48ac2759e9f84212d50a08a4da0
     description: "Markdown parser plugin for IntentumDiff (tree-sitter-md block grammar, full-parse mode)"
     wasm_checksums:
-      markdown_parser.wasm: b010f448af3807c721e07b52301aa7c10c9697dc67c19bb7a16ed082a509aa84
+      markdown_parser.wasm: d51ba0b75aea5456e48777b0f50779591009c20236f5bef4e9e204264c77738a
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-mdx-parser:
     source: git
-    ref: 9fbc9cb6a908d4b04e542007fe5e528e70e7bf00
+    ref: 9d0617caa06c8b29abe5dc99792e9fcd826c47c2
     description: "MDX (Markdown + JSX) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      mdx_parser.wasm: 8283bbfd61049a7297eb6285f2b13ab85a77751bd45b5da8153a4f81a6358372
+      mdx_parser.wasm: 61de059ac53226f0c7a27b659a04476a2babfc8b29796ea7a6c9369f4baa0c34
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -384,19 +384,19 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-plsql-parser:
     source: git
-    ref: b12779263de1a9bb92a7b3000a1cbe03c1b4b18a
+    ref: 5544bdda9b8bddcc2c7a1f5b704d24865c9a0987
     description: "PL/SQL (Oracle) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      plsql_parser.wasm: 1eb358c6687bbcf71cd58412ab316a39490bf23161494a8564b5cf2f02b18e10
+      plsql_parser.wasm: 6842dfca66b3fa99c80492419840cfc3a46243c1ad8be75b13466b06e6fd833c
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-po-parser:
     source: git
-    ref: 3211a18e888090589b5f1748c9e57f554796160a
+    ref: 9ae482bbe7bfdc89eb33f45c525e573d4e3f9889
     description: "Lightweight PO/gettext full-parse parser plugin for IntentumDiff"
     wasm_checksums:
-      po_parser.wasm: 2f88105624cdd7c03ce6e82648164f3350d7f1c098a0fc504a670000cf8dfe8a
+      po_parser.wasm: 6a779b05ba2db70256550063ff870ffc1a56c229bd2a55f5832353169891118a
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -411,10 +411,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-powershell-parser:
     source: git
-    ref: f6cecb44cfb379d816b964a4949a17166417b6bc
+    ref: dff586e87295a5f6bee0b87491f2489da16bd80c
     description: "PowerShell parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      powershell_parser.wasm: e665b3299477156081b9e60c01a25879ed34e2aee4d53fe270d70b8b14842868
+      powershell_parser.wasm: 95752a8d41575479afacf0fcde55b13b472920fb8183fc961a0f3b21de87236d
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -537,10 +537,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-svelte-parser:
     source: git
-    ref: d9d7019098e1a507f502ee685f6554b83d01d731
+    ref: 8c38006368d40121a6301324767e9cfaf418b364
     description: "Svelte component parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      svelte_parser.wasm: 4f5a5a07e487922af0d5ee515b53d3f83c4fd60f3033904c21ce052fc1263e79
+      svelte_parser.wasm: 8493a591b3c18d65af833b8306cf5cbe55d72cf2f704db28e24eee701e961c71
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -573,10 +573,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-tsql-parser:
     source: git
-    ref: 0ee670bb2772baab5b0c9ff98c58054d0e421569
+    ref: 4acd8cdc4859b810e4a8055cde68ecbce7155004
     description: "T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      tsql_parser.wasm: 0d9729cc64e52b3d753fe3f593fcaf06ef531510aed1bfb7716756769f37ab57
+      tsql_parser.wasm: 8c1631902f0e07541ca23700ce99bba3545cb1f7cc5db79f82c672c099525e9c
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
