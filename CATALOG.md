@@ -55,7 +55,7 @@ AssemblyScript parser plugin for IntentumDiff (full-parse mode)
 
 Astro component parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `84b6c526424fbca73f2c82631674c8fec73322b7`
+- **Source**: git `0cbcc2d5c1e196e1946337330d92a74f21b7762c`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-astro-parser`
@@ -307,7 +307,7 @@ Lightweight LaTeX full-parse parser plugin for IntentumDiff
 
 Lua parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `8a53b4e1e40ff44e38256485bebc36045b76a198`
+- **Source**: git `7ac427dd03060f2f18393a5b6a876e11d233665a`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-lua-parser`
@@ -388,7 +388,7 @@ PHP parser plugin for IntentumDiff (full-parse mode)
 
 PL/SQL (Oracle) parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `fd516d90b39200be9c248a020265bdd0ab12c796`
+- **Source**: git `b12779263de1a9bb92a7b3000a1cbe03c1b4b18a`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-plsql-parser`
@@ -523,7 +523,7 @@ SCSS parser plugin for IntentumDiff (full-parse mode)
 
 SQL parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `36db19a3746bbd9d50b23852cb32331d036df6e2`
+- **Source**: git `f58dd229b10cfab917cc0f3dd2cbb9502fa88586`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-sql-parser`
@@ -541,7 +541,7 @@ Squirrel parser plugin for IntentumDiff (interpret-cst mode)
 
 Svelte component parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `b1086a6ccc6a3e838de23b1b6980cda69e0514f7`
+- **Source**: git `d9d7019098e1a507f502ee685f6554b83d01d731`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-svelte-parser`
@@ -586,7 +586,7 @@ T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
 
 Visual Basic .NET parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `49fadfcfbba9582db7e2636077e0b84e0940d4b7`
+- **Source**: git `fa9c4f6da7346dcb5e2bdd7039d59905f299c3ea`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-vbnet-parser`
@@ -595,7 +595,7 @@ Visual Basic .NET parser plugin for IntentumDiff (full-parse mode)
 
 Vue SFC parser plugin for IntentumDiff (full-parse mode)
 
-- **Source**: git `b8f84aacb7e1597e9d827f22b6880ca261611fe1`
+- **Source**: git `b0a1ff0426b01e533212954c7d0fd4cb02dcf6ac`
 - **ABI target**: `1.0.0`
 - **Capabilities**: `parser`
 - **Install**: `intentumdiff plugins add intentumdiff-vue-parser`
