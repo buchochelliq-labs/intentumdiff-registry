@@ -159,10 +159,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-elixir-parser:
     source: git
-    ref: 271639e2a915b40dced33ada5b66971be8e78779
+    ref: 0e61d7c613a507bfc19959078bfa2f23420d4f24
     description: "Elixir parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      elixir_parser.wasm: d9b46ad07ee8362f1e71e5216b4a3349064f0789b81dbe2b4d41013360c56ff2
+      elixir_parser.wasm: 3a14ced5a58bb8c6cb059f50166ea0f99677d7b44dd658abb60ffcf29535db9c
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -222,10 +222,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-groovy-parser:
     source: git
-    ref: 538dcb447d4841d7a5de2e9a12683c52767c84ce
+    ref: 332b61dcf8e9085a92733722ef21ea31af48c4b1
     description: "Groovy parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      groovy_parser.wasm: 4309a9cfa8fb81a61fcb512503635557c4ab4c8e1d327d7016e69aa25418c586
+      groovy_parser.wasm: 08c4db2e6feab8ae91c226e8b620302e2678b206a846dc7906e4203b60281dce
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -285,10 +285,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-kotlin-parser:
     source: git
-    ref: 962041653b9698b4db965ac2414faa373c11c6f8
+    ref: 76e9a4e98542109c2fe7abb59b87c41586dac459
     description: "Kotlin parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      kotlin_parser.wasm: cf995848a59fa1f3253247bd03689cd231d0603d2751c123189cb79b3e0f5532
+      kotlin_parser.wasm: 4497d5a9496e5c71ad6a349ac078781ee21610eb18a6df56c03284e1e87c088f
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -357,10 +357,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-odin-parser:
     source: git
-    ref: 9078c6bd287925b81bc9d5e0c62e3701993fd84c
+    ref: ab8f973a6194cae812a4bb2f57aceb472249b89e
     description: "Odin parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      odin_parser.wasm: 7c28ad5faa074a362da17fee4a42b6386d71cbbb25f3ebc42c69754d61be7d6f
+      odin_parser.wasm: ee9d138fc00480289ba31e65aa44efe6eff49a1f9f421ce34227b93823b4d3ae
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -411,10 +411,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-powershell-parser:
     source: git
-    ref: dff586e87295a5f6bee0b87491f2489da16bd80c
+    ref: 7006a148c6ad748aca4c3e6c1b2de736746a2506
     description: "PowerShell parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      powershell_parser.wasm: 95752a8d41575479afacf0fcde55b13b472920fb8183fc961a0f3b21de87236d
+      powershell_parser.wasm: 02556502213c9c4a0dbe382421198bb5a9678a937430e5963f1fe15afe06889b
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -546,10 +546,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-swift-parser:
     source: git
-    ref: 24cbaddb3c300f86bf02cb57688ef366fa92132d
+    ref: 8beef3ca16c950ac8ebf642bc2f80c5e7e98304e
     description: "Swift parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      swift_parser.wasm: fb6f3c253c70f77ae2c188424432a09fcc3f0d1d50bbc80c5b01bcc50eb8c678
+      swift_parser.wasm: 0757dc7c76dbc2858dd151a6fa25f082949b8553a23ac8ba3103b1310bb882e4
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -627,10 +627,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-zig-parser:
     source: git
-    ref: c45e928c584e4280e598153ca07e3382674a513b
+    ref: 8f8bd74c76a11f9e27bd7a540c74217b5d3109c4
     description: "Zig parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      zig_parser.wasm: cd9419d03f343bc38b2558bf8cfea323c8cb8b1d63d3162e5ed2b274149a9806
+      zig_parser.wasm: dd53c1a7c6fd8da7687196b21cc10b769239d9f382085909590eb7e20f8a002f
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
