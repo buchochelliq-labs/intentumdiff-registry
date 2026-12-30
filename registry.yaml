@@ -87,37 +87,37 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-cpp-parser:
     source: git
-    ref: ba77755be3df6e61c32bd9e9507db2fc1c507d49
+    ref: f03e9d0c4c487420da2a9c66ede14fd9f6c2a2f8
     description: "C/C++ parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      cpp_parser.wasm: acd180970575e7064c5dc19b58a513604d2580f693c46eceeb7730a3e7f82e9a
+      cpp_parser.wasm: 0a32a324d732ea3544b065151318ab0fae60e90e708360c3658deb4cc053630c
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-csharp-parser:
     source: git
-    ref: 69486fac2968b39f79883932520b2a4fd4517095
+    ref: bec8e6e74442828c1156405dc50d1388f16876b6
     description: "C# parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      csharp_parser.wasm: d511f1f809eba9b4c682cd00d25a2b61eabc11a334c16cc797e6d67fa8885550
+      csharp_parser.wasm: 54a8e9bc2ba1d4a8b15286ff64fa3d5c1b0619f79deed98c10a290fef538d317
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-css-parser:
     source: git
-    ref: 4946bf55a1ec0a34d100f5c6710364e6b8d27efe
+    ref: 71ab37fd6c3c0a603c3fd976381fe7c6cb9b71cf
     description: "CSS parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      css_parser.wasm: 3bcb107f6886cc95821366abeec44c852a7251d8909576b026dfb395ae6c1b9e
+      css_parser.wasm: 1c90e3a426ea8d58efb68e653998540e123b1d4bef094fa9eddf5ae806b171c1
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-dart-parser:
     source: git
-    ref: 386a9f23b15c3d4c923a3c7316f2597f473908cd
+    ref: 198b7c2101eb7584894a4f1332072dabc713e879
     description: "Dart parser plugin for IntentumDiff (interpret-cst mode)"
     wasm_checksums:
-      dart_parser.wasm: 149555a069b7a5df6451925635884f1c68eb7dcf2c7fe86fd02af8b02b11b051
+      dart_parser.wasm: a2c2650194788d8c72ec88c0ee0492b1dd3b7b42a92e88013960b3850b0715ed
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -150,10 +150,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-dockerfile-parser:
     source: git
-    ref: d23d2870cc4f902e7cace057c5b2b82b25c13697
+    ref: c4a2102812a161c84591c9c1e825f0e39f38a3d7
     description: "Dockerfile parser plugin for IntentumDiff (interpret-cst mode)"
     wasm_checksums:
-      dockerfile_parser.wasm: ec6c22c03e7c900f298166870c21f680490bf6eedf7abfe031d51bc366a8d171
+      dockerfile_parser.wasm: e067e7e0cb9bdf122aef54f740a37131563423005dee13b038795e1c304dda08
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -195,10 +195,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-go-parser:
     source: git
-    ref: 9b8bb9ac63d43a068687f23efc9984bddda11775
+    ref: 7734648d168f82bee3212e3aac845108cfd31ce3
     description: "Go parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      go_parser.wasm: b19beca16c0ce00beaaebb1bdd84728760c55df20091fffc09c5041d3bad1b9e
+      go_parser.wasm: 0bef6b58def987263fa52bfdb7eb981cb25c740e7f67bf0a9646a2738a55fab1
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -240,10 +240,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-html-parser:
     source: git
-    ref: 606cf8006da5dc8b81ca25c76c917720689f2e9c
+    ref: e675c927e3df41c6125fd9ab60e416b3a8a1cb2f
     description: "HTML parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      html_parser.wasm: 0a3fea5635e35194c32b7a5a2a61cb0476b12ef141d24369fa4fe381a00cf9cf
+      html_parser.wasm: f9a466f0031e32074fdd01f4cc033443878967b874ba230322c262bc9b480337
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -258,19 +258,19 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-java-parser:
     source: git
-    ref: 18351865331ef709c6c607ff59598cb8cd07b4d1
+    ref: e961d0f35f5d12d86ff4b763956f653bad9c6d69
     description: "Java parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      java_parser.wasm: dc9110858bcb13e5acab239a0f499a6579adbfed11899ad76841c33578ef736e
+      java_parser.wasm: c0c10871a83e34f78f9fb7d716969184b14c9c71b9b837df19643129af629c06
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-js-ts-parser:
     source: git
-    ref: 52382b7892fd8f7a56a294e1332d45c0459681da
+    ref: fce93edeb2857b864cf5358617596e9e0a29fd09
     description: "JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      js_ts_parser.wasm: f4c5a8856674de404abe87415cec4c81a9f7a5a12f6b0e7c282dc46066e0e645
+      js_ts_parser.wasm: 51fd263d2c5e62a1cb689b7c33f19320809d317f5d4feb6a7edc8243966ce05c
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -303,10 +303,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-lua-parser:
     source: git
-    ref: bde8f03c09cfc2988682bcc6a2f29a19bffa6a09
+    ref: a087f2a2f2d491d77ad4aee70a1966beb2b5fceb
     description: "Lua parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      lua_parser.wasm: 279705ddd11a5a409d0ac7f481db3c41f79b41b4a1f04c21da848770aa729fcc
+      lua_parser.wasm: f44694333f1e7788fecf31a3501242009b74042a84041261b0758cda9cd782c8
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -348,10 +348,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-ocaml-parser:
     source: git
-    ref: 101229ed163386b01d855fa9a57d245a862c7bae
+    ref: 9c957f25c1cf03e61702d88a171024d81cbbd1ac
     description: "Lightweight OCaml full-parse parser plugin for IntentumDiff"
     wasm_checksums:
-      ocaml_parser.wasm: 3f6d4c78da1543203a187d93905f5745b9197034a6df8f84cd3eb35e7894a22a
+      ocaml_parser.wasm: f4e275b5a3503c25faf65236fdd3949c511632719c8c1eedf9e15d974a0a0496
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -366,10 +366,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-perl-parser:
     source: git
-    ref: baf8af227efd2b45cd071ff172eecada4edf303b
+    ref: 575c1307899697e23c4653cf738a8d057bee4851
     description: "Perl parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      perl_parser.wasm: 8917f9bdac5a09cebce315c9d1807e4e73217b5dc243d305bc1ed77e75b11ba4
+      perl_parser.wasm: 51cb6328f27677cb8a79fb481ccc0491529049616d4e54b06cabbfa085c875f4
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -474,10 +474,10 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-ruby-parser:
     source: git
-    ref: c910dcdac1c6f5c9513ffdaa9da410d49cd6c97f
+    ref: 263fa3371008866011636ba517b2cc465446431f
     description: "Ruby parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      ruby_parser.wasm: 19f040525eaf499c70001abea7a99c08083b42b472abd4d9c4f5a4d53ba01a70
+      ruby_parser.wasm: 6010beac7704442c591da8c07b17d3ce44e2bbcf3945be2d444eb307cf34f42e
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
@@ -501,28 +501,28 @@ plugins:
     abi_target: "1.0.0"
   intentumdiff-scala-parser:
     source: git
-    ref: 5413dee1c938ef772620170aa8c3e716c7199173
+    ref: 32b9e03db4be2fc2123d0a264b138f401f37f75c
     description: "Scala parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      scala_parser.wasm: 6169ded07973640348b2691a5620625f7ddf838e2a1e9b656a61dd8d3470b04b
+      scala_parser.wasm: 3a056e3d57dd7cc10cccc8e68c8816bac71952d2514a0897344c080e1e23440d
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-scss-parser:
     source: git
-    ref: 53304376b29de35c26c6fe01428e00cd612460ca
+    ref: 5e446f6824b0887236d227bb7aa4c4d53d4be784
     description: "SCSS parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      scss_parser.wasm: c493a2af3aede02fe2f9ebabe918d6540bb2e094dad2f09b7ff1a158b9499b07
+      scss_parser.wasm: d855dc90208c8249aed011331264ca7fb5f42aef6333a5cc9ce41732da09fe5f
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
   intentumdiff-sql-parser:
     source: git
-    ref: f58dd229b10cfab917cc0f3dd2cbb9502fa88586
+    ref: 4d372658286e03821abaae54064ad2446be46cae
     description: "SQL parser plugin for IntentumDiff (full-parse mode)"
     wasm_checksums:
-      sql_parser.wasm: af306b1cb5072bc7e1536d7009d170b402667d453cbe9605d0f783136f000685
+      sql_parser.wasm: a746e62811705aa8829b3a9b70f6e0f887da530eac315a36517fb42b5e2d61df
     trust_tier: official
     capabilities: [parser]
     abi_target: "1.0.0"
