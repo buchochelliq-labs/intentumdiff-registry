@@ -635,12 +635,13 @@ plugins:
     capabilities: [parser]
     abi_target: "1.0.0"
 
-## Release candidate renderer bundle, independently hashed from exact Core CI #40715548099.
-## Artifact: renderer-components (zip sha256 50e4ca62433853716d932778cb2dfc8f7d54d07c487ee772b9b65e786e9bfa64).
+## Release candidate renderer bundle, independently hashed from exact Core CI #52731024866.
+## Artifact: renderer-components (zip sha256 36eb623186ba822b01166e2fe6af758b06e2d000f469e8c4026f6db9c66680d3).
+## GitHub deletes it on 2027-01-29. The build is reproducible: a later run of the same sources gives the same checksums.
 ## These are non-parser Wasm components, so do not publish them as fake plugin entries.
 renderer_components:
   repository: intentumdiff-core
-  ref: 97bb60cf98e4155c2a7e5fec6404432a89c4aede
+  ref: 1ef5d4b16d129a5c68761ea386b269a8e6b7cbfc
   artifact: renderer-components
   wasm_checksums:
     html_renderer.wasm: 40794e2365f4f960cfd125089907b09cdb46b1d72cf79ec030516c46282e228c
